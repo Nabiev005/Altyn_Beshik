@@ -1,0 +1,7 @@
+{
+  "name": "Алтын Бешик IT Academy",
+  "description": "Келечекти терметкен билим - Баткендеги заманбап IT академиясы",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
